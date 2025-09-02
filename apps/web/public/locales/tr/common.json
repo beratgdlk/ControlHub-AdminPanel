@@ -56,9 +56,9 @@
   },
   "navigation": {
     "dashboard": "Ana Sayfa",
-    "projects": "Projeler",
+    "projects": "Modüller",
     "tasks": "Görevler",
-    "team": "Ekip",
+    "team": "Kullanıcılar",
     "analytics": "Analitik",
     "settings": "Ayarlar"
   },

@@ -56,9 +56,9 @@
   },
   "navigation": {
     "dashboard": "Dashboard",
-    "projects": "Projects",
+    "projects": "Modules",
     "tasks": "Tasks",
-    "team": "Team",
+    "team": "Users",
     "analytics": "Analytics",
     "settings": "Settings"
   },

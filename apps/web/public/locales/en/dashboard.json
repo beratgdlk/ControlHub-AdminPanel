@@ -1,23 +1,23 @@
 {
-  "title": "Project Dashboard",
-  "subtitle": "Welcome back! Here's your project overview.",
+  "title": "ControlHub Dashboard",
+  "subtitle": "Welcome back! Here's your system overview.",
   "buttons": {
     "exportReport": "Export Report",
-    "newProject": "New Project"
+    "newProject": "New Module"
   },
   "tabs": {
     "overview": "Overview",
-    "projects": "Projects",
-    "team": "Team",
+    "projects": "Modules",
+    "team": "Users",
     "analytics": "Analytics"
   },
   "metrics": {
     "activeProjects": {
-      "title": "Active Projects",
+      "title": "Active Modules",
       "subtitle": "+{{count}} new this month"
     },
     "teamMembers": {
-      "title": "Team Members",
+      "title": "System Users",
       "subtitle": "+{{count}} new this week"
     },
     "tasksCompleted": {
@@ -31,12 +31,12 @@
   },
   "charts": {
     "projectTimeline": {
-      "title": "Project Timeline",
-      "description": "Monthly project completion overview"
+      "title": "System Timeline",
+      "description": "Monthly system activity overview"
     },
     "recentProjects": {
-      "title": "Recent Projects",
-      "description": "Latest project activities and updates"
+      "title": "Recent Activities",
+      "description": "Latest system activities and updates"
     }
   },
   "projectStatus": {
@@ -46,15 +46,15 @@
     "delayed": "Delayed"
   },
   "projects": {
-    "ecommerce": "E-commerce Platform",
-    "ecommerceDesc": "Mobile app redesign",
-    "dataAnalytics": "Data Analytics",
-    "dataAnalyticsDesc": "Business intelligence dashboard",
-    "apiIntegration": "API Integration",
-    "apiIntegrationDesc": "Third-party service connections",
-    "uiLibrary": "UI Component Library",
-    "uiLibraryDesc": "Reusable design system",
-    "machineLearning": "Machine Learning",
-    "machineLearningDesc": "Predictive analytics model"
+    "ecommerce": "User Management",
+    "ecommerceDesc": "User roles and permissions",
+    "dataAnalytics": "System Analytics",
+    "dataAnalyticsDesc": "Performance monitoring dashboard",
+    "apiIntegration": "API Management",
+    "apiIntegrationDesc": "External service integrations",
+    "uiLibrary": "Admin Interface",
+    "uiLibraryDesc": "Control panel components",
+    "machineLearning": "Data Processing",
+    "machineLearningDesc": "Automated data analysis"
   }
 }

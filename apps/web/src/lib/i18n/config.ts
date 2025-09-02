@@ -1,20 +1,20 @@
 import i18n from "i18next";
-import { initReactI18next } from "react-i18next";
 import LanguageDetector from "i18next-browser-languagedetector";
 import Backend from "i18next-http-backend";
+import { initReactI18next } from "react-i18next";
 
-import commonTR from "../../../public/locales/tr/common.json";
-import commonEN from "../../../public/locales/en/common.json";
-import dashboardTR from "../../../public/locales/tr/dashboard.json";
-import dashboardEN from "../../../public/locales/en/dashboard.json";
-import tasksTR from "../../../public/locales/tr/tasks.json";
-import tasksEN from "../../../public/locales/en/tasks.json";
-import projectsTR from "../../../public/locales/tr/projects.json";
-import projectsEN from "../../../public/locales/en/projects.json";
-import analyticsTR from "../../../public/locales/tr/analytics.json";
 import analyticsEN from "../../../public/locales/en/analytics.json";
-import teamTR from "../../../public/locales/tr/team.json";
+import commonEN from "../../../public/locales/en/common.json";
+import dashboardEN from "../../../public/locales/en/dashboard.json";
+import projectsEN from "../../../public/locales/en/projects.json";
+import tasksEN from "../../../public/locales/en/tasks.json";
 import teamEN from "../../../public/locales/en/team.json";
+import analyticsTR from "../../../public/locales/tr/analytics.json";
+import commonTR from "../../../public/locales/tr/common.json";
+import dashboardTR from "../../../public/locales/tr/dashboard.json";
+import projectsTR from "../../../public/locales/tr/projects.json";
+import tasksTR from "../../../public/locales/tr/tasks.json";
+import teamTR from "../../../public/locales/tr/team.json";
 
 export const SUPPORTED_LANGUAGES = {
   tr: {
@@ -60,8 +60,8 @@ i18n
 
     detection: {
       order: ["localStorage", "navigator", "htmlTag"],
-      lookupLocalStorage: "devflow-language",
-      lookupCookie: "devflow-language",
+      lookupLocalStorage: "controlhub-language",
+      lookupCookie: "controlhub-language",
       lookupFromPathIndex: 0,
       checkWhitelist: true,
     },

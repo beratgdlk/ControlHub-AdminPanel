@@ -1,23 +1,22 @@
-# DevFlow - Project Management Dashboard
+# ControlHub - Modern Admin Management System
 
-Modern project management and team collaboration platform built with React, TypeScript, and ShadcnUI. Designed for scalability, performance, and exceptional user experience.
+Modern admin panel and management system built with React, TypeScript, and ShadcnUI. Designed for scalability, performance, and exceptional user experience.
 
-![alt text](public/images/devflow-admin.png)
+![ControlHub Admin Panel](public/images/controlhub-admin.png)
 
-DevFlow provides a comprehensive solution for managing projects, tracking team performance, and visualizing progress through beautiful analytics dashboards. This project showcases modern React development patterns and state-of-the-art UI components.
-
-> This is not a starter project (template) though. I'll probably make one in the future.
+ControlHub provides a comprehensive solution for managing admin operations, tracking system performance, and visualizing data through beautiful analytics dashboards. This project showcases modern React development patterns and state-of-the-art UI components.
 
 ## Features
 
-- 📊 **Project Analytics** - Real-time project metrics and KPI tracking
-- 👥 **Team Management** - User roles, permissions, and collaboration tools
+- 📊 **System Analytics** - Real-time system metrics and performance tracking
+- 👥 **User Management** - User roles, permissions, and access control
 - 📈 **Advanced Charts** - Interactive data visualizations with Recharts
 - 🎨 **Modern UI** - Beautiful interface with light/dark mode support
 - 📱 **Responsive Design** - Works seamlessly across all devices
-- 🔍 **Global Search** - Quick access to projects, tasks, and team members
-- ⚡ **Real-time Updates** - Live collaboration and instant notifications
+- 🔍 **Global Search** - Quick access to users, data, and system components
+- ⚡ **Real-time Updates** - Live data updates and instant notifications
 - 🛡️ **Enterprise Security** - Role-based access control and data protection
+- 🔧 **Admin Tools** - Comprehensive administration and configuration tools
 
 ## Tech Stack
 
@@ -29,51 +28,53 @@ DevFlow provides a comprehensive solution for managing projects, tracking team p
 
 **Type Checking:** [TypeScript](https://www.typescriptlang.org/)
 
-**Linting/Formatting:** [Eslint](https://eslint.org/) & [Prettier](https://prettier.io/)
+**Linting/Formatting:** [Biome](https://biomejs.dev/)
 
 **Icons:** [Tabler Icons](https://tabler.io/icons)
 
-**Auth (partial):** [Clerk](https://go.clerk.com/GttUAaK)
+**State Management:** [Zustand](https://zustand-demo.pmnd.rs/)
+
+**API Client:** [TanStack Query](https://tanstack.com/query/latest)
 
 ## Run Locally
 
 Clone the project
 
 ```bash
-  git clone https://github.com/satnaing/shadcn-admin.git
+git clone <your-controlhub-repo-url>
 ```
 
 Go to the project directory
 
 ```bash
-  cd shadcn-admin
+cd controlhub
 ```
 
 Install dependencies
 
 ```bash
-  pnpm install
+bun install
 ```
 
-Start the server
+Start the development server
 
 ```bash
-  pnpm run dev
+bun run dev:web
 ```
 
-## Sponsoring this project ❤️
+## Project Structure
 
-If you find this project helpful or use this in your own work, consider [sponsoring me](https://github.com/sponsors/satnaing) to support development and maintenance. You can [buy me a coffee](https://buymeacoffee.com/satnaing) as well. Don’t worry, every penny helps. Thank you! 🙏
-
-For questions or sponsorship inquiries, feel free to reach out at [contact@satnaing.dev](mailto:contact@satnaing.dev).
-
-### Current Sponsor
-
-- [Clerk](https://go.clerk.com/GttUAaK) - for backing the implementation of Clerk in this project
-
-## Author
-
-Crafted with 🤍 by [@satnaing](https://github.com/satnaing)
+```
+apps/web/
+├── src/
+│   ├── components/     # Reusable UI components
+│   ├── routes/         # Application routes
+│   ├── lib/           # Utility functions and configs
+│   ├── context/       # React contexts
+│   └── assets/        # Static assets
+├── public/            # Public assets
+└── index.html         # HTML template
+```
 
 ## License
 
